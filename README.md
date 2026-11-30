@@ -3,7 +3,7 @@
 7시즌(2018~2024) 기록을 직접 크롤링하고, 팀별 **승수·무승부 수를 포아송 회귀**로 예측해
 진행 중인 2025 시즌 성적(팀당 115~122경기, 시즌의 약 83% 시점)에 잔여 경기 기대 승무패를 더해 최종 순위를 낸 공모전 프로젝트.
 
-2025 KBO 오픈데이터 활용 공모전 **스마트융합대학장상** · 3인 팀(조장)
+2025 오픈데이터 활용 KBO 빅데이터 콘테스트 **스마트융합대학장상** · 3인 팀(조장)
 
 **프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/f8783f9aaedb82df8483011f0a588f95)**
 **발표 보고서 → [Google Drive](https://drive.google.com/drive/folders/1Q3K9YiBtPmVPozQ_bJdL0rC-D6o4YxaY)**
