@@ -5,7 +5,7 @@
 
 2025 오픈데이터 활용 KBO 빅데이터 콘테스트 **스마트융합대학장상** · 3인 팀(조장)
 
-**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/f8783f9aaedb82df8483011f0a588f95)**
+**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/2025-KBO-ac583f9aaedb83b0beaa8164b7b245e2)**
 **발표 보고서 → [Google Drive](https://drive.google.com/drive/folders/1Q3K9YiBtPmVPozQ_bJdL0rC-D6o4YxaY)**
 
 ## 핵심 포인트
